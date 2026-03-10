@@ -31,7 +31,9 @@ Pamięć wspóldzielona zawiera:
 - jest_czyt() - zmiana roli na czytelnika
 
 Uruchomienie
+```
 make
 ./czypis.out
+```
 
 Aby przerwać: Ctrl+C
